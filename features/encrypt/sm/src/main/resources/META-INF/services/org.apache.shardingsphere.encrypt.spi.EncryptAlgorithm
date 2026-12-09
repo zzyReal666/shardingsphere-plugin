@@ -17,3 +17,4 @@
 
 org.apache.shardingsphere.encrypt.sm.algorithm.assisted.SM3AssistedEncryptAlgorithm
 org.apache.shardingsphere.encrypt.sm.algorithm.standard.SM4EncryptAlgorithm
+org.apache.shardingsphere.encrypt.sm.algorithm.standard.SM4CbcHmacEncryptAlgorithm
